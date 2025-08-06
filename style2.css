@@ -1,0 +1,244 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: black;
+}
+
+.main {
+  background-color: black;
+  width: 100%;
+  height: 800px;
+  position: absolute;
+  display: flex;
+}
+
+.footer {
+  background-color: black;
+  position: fixed;
+  top: 775px;
+  width: 100%;
+  height: 150px;
+}
+
+.image {
+  background-color: black;
+  height: 701px;
+  width: 585px;
+  position: absolute;
+  left: 252px;
+  top: 30px;
+}
+
+.detail {
+  background-color: black;
+  height: 701px;
+  width: 355px;
+  position: absolute;
+  right: 200px;
+  top: 30px;
+  left: 837px;
+}
+
+img {
+  width: 350px;
+  position: absolute;
+  top: 220px;
+  left: 80px;
+}
+
+#logo {
+  position: absolute;
+  left: 40px;
+  top: 170px;
+  height: 60px;
+  width: 275px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  position: absolute;
+  row-gap: 8px;
+  padding-top: 250px;
+  padding-left: 38px;
+  margin-bottom: 0.1px;
+}
+
+.form input {
+  padding-left: 6px;
+  color: white;
+  width: 260px;
+  height: 36px;
+  border-radius: 3px;
+  border: 0.7px solid white;
+  background-color: black;
+}
+
+.form input::placeholder {
+  padding-left: 1px;
+  color: white;
+  opacity: 0.7;
+}
+
+.form input:focus {
+  outline: none;
+}
+
+.form-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.form-btn button {
+  margin-top: 8px;
+  height: 32px;
+  width: 270px;
+  background-color: #3844ac;
+  color: white;
+  border: 1px solid #3844ac;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  margin: 20px 0;
+}
+
+.divider .line {
+  flex: 1;
+  height: 1px;
+  background-color: #b8adadf7;
+  opacity: 0.3;
+}
+
+.divider .or-text {
+  padding: 0 12px;
+  color: #8e8e8e;
+  font-weight: 600;
+  font-size: 13px;
+}
+
+#fb {
+  height: 19.88px;
+  width: 20px;
+  position: absolute;
+  top: 450px;
+}
+
+.fb-logo-div {
+  display: flex;
+  flex-direction: row;
+}
+
+span a {
+  position: absolute;
+  bottom: -13px;
+  left: 110px;
+  text-decoration: none;
+  color: rgb(31, 122, 220);
+}
+
+#forgot {
+  position: absolute;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  top: 490px;
+  left: 110px;
+  color: white;
+  text-decoration: none;
+}
+
+#forgot:hover {
+  text-decoration: underline;
+}
+
+.newacc {
+  display: flex;
+  flex-direction: row;
+  position: absolute;
+  bottom: 115px;
+  left: 70px;
+}
+
+.newacc p {
+  color: white;
+}
+
+.newacc a {
+  color: white;
+}
+
+#sign-up {
+  text-decoration: none;
+  color: #457cfc;
+}
+
+.first-line {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 10px 16px;
+  padding: 20px;
+  justify-content: center;
+}
+
+.first-line a {
+  text-decoration: none;
+  color: white;
+  font-size: 13px;
+  opacity: 0.7;
+}
+
+.first-line a:hover {
+  text-decoration: underline;
+}
+
+.footer-meta {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.lang-select {
+  font-size: 12px;
+  border: none;
+  background: transparent;
+  color: white;
+  opacity: 0.7;
+}
+
+.second-line {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin-top: 5px;
+}
+
+.second-line span {
+  color: white;
+  opacity: 0.7;
+  font-size: 13px;
+}
+
+/* Responsive: Hide image on small screens */
+@media screen and (max-width: 1000px) {
+  .image {
+    display: none;
+  }
+
+  .detail {
+    left: 0;
+    right: 0;
+    margin: auto;
+  }
+}
